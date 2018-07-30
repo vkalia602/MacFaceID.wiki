@@ -12,3 +12,5 @@ Brew install tcl-tk
 pip3 install matplotlib
 - keyring
 pip3 install keyring
+
+https://hackernoon.com/the-one-stop-guide-to-easy-cross-platform-python-freezing-part-1-c53e66556a0a
